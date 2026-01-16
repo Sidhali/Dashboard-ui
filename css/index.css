@@ -1,0 +1,435 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    background-color: rgb(32, 54, 76);
+    width: 20%;
+    height: 100vh;
+    color: white;
+
+}
+
+.top-part {
+    background-color: rgb(222, 237, 238);
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    padding-bottom: 60px;
+
+
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card-1 {
+    display: flex;
+    width: 25%;
+    background-color: rgb(62, 162, 244);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-2 {
+    display: flex;
+    width: 25%;
+    background-color: rgb(244, 208, 62);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-3 {
+    display: flex;
+    width: 25%;
+    background-color: rgb(53, 164, 39);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-4 {
+    display: flex;
+    width: 25%;
+    background-color: rgb(122, 64, 163);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.task-overview-h2 {
+    font-family: Montserrat, sans-serif;
+    margin: 0px 0px 20px 0px;
+    color: rgb(123, 122, 120);
+}
+
+.search-input {
+    width: 500px;
+    height: 40px;
+    border: 1px solid #cbcecb;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.search-bar {
+    margin: 30px 0px 20px 300px;
+    height: 25%;
+    width: 10%;
+}
+
+.dashboard-h2 {
+    font-family: Montserrat, sans-serif;
+    color: rgb(118, 117, 114);
+    margin: 20px 0px 20px 50px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(223, 220, 220);
+}
+
+.card-top {
+    display: flex;
+    width: 25%;
+    background-color: rgb(122, 64, 163);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.item {
+    background-color: black;
+    width: 250px;
+    height: 300px;
+
+}
+
+.sidenav_Items {
+    display: flex;
+    gap: 5px;
+    margin-left: 10px;
+    justify-content: flex-start;
+    height: auto;
+    width: 90%;
+    padding: 3%;
+}
+
+.sidenav_Items:hover {
+    background-color: green;
+    opacity: .5;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.task-overview {
+    margin: 10px 20px 5px 20px;
+}
+
+.task-overview-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.task-box {
+    width: 40%;
+    height: 130px;
+    background-color: rgb(244, 244, 241);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.task-box-inner {
+    margin: 0;
+}
+
+.task-text,
+.task-text-progress,
+.task-text-hold {
+    padding: 30px 0 0 10px;
+    font-size: 15px;
+}
+
+.task-text {
+    color: rgb(122, 114, 114);
+}
+
+.task-text-progress {
+    color: rgb(108, 105, 105);
+}
+
+.task-text-hold {
+    color: rgb(105, 102, 102);
+}
+
+.progress-row {
+    display: flex;
+    margin: 10px 0 0 10px;
+}
+
+.progress-green {
+    background-color: rgb(69, 156, 71);
+    width: 200px;
+    height: 20px;
+}
+
+.progress-green-light {
+    background-color: rgb(200, 231, 183);
+    width: 20px;
+    height: 20px;
+}
+
+.progress-orange {
+    background-color: rgb(239, 127, 15);
+    width: 200px;
+    height: 20px;
+}
+
+.progress-orange-light {
+    background-color: rgb(252, 201, 172);
+    width: 20px;
+    height: 20px;
+}
+
+.progress-purple {
+    background-color: rgb(143, 56, 157);
+    width: 200px;
+    height: 20px;
+}
+
+.progress-purple-light {
+    background-color: rgb(243, 172, 252);
+    width: 20px;
+    height: 20px;
+}
+
+.task-overview-status {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+
+.status-row {
+    display: flex;
+    gap: 5px;
+}
+
+.dot-green,
+.dot-green-light,
+.dot-orange,
+.dot-purple,
+.dot-pink {
+    width: 10px;
+    height: 10px;
+    margin: 10px 0 0 10px;
+}
+
+.dot-green {
+    background-color: rgb(174, 223, 179);
+    border-radius: 30px;
+}
+
+.dot-green-light {
+    background-color: rgb(207, 236, 201);
+}
+
+.dot-orange {
+    background-color: rgb(239, 187, 145);
+    border-radius: 30px;
+}
+
+.dot-purple {
+    background-color: rgb(215, 145, 239);
+    border-radius: 30px;
+}
+
+.dot-pink {
+    background-color: rgb(239, 145, 217);
+}
+
+.status-text {
+    padding: 5px 0;
+    color: rgb(121, 122, 122);
+}
+
+.status-text-dark {
+    padding: 5px 0;
+    color: rgb(106, 107, 107);
+}
+
+.status-text-light {
+    padding: 5px 20px 0 0;
+    color: rgb(178, 181, 180);
+}
+
+.status-text-grey {
+    padding: 5px 20px 0 0;
+    color: rgb(159, 163, 163);
+}
+
+.status-text-hold {
+    padding: 5px 0;
+    color: rgb(109, 106, 106);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 360px 360px 360px;
+    gap: 1em;
+    justify-content: center;
+}
+
+.item {
+    width: 100%;
+    height: 260px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Column backgrounds */
+.todo-bg {
+    background-color: rgb(196, 233, 255);
+}
+
+.progress-bg {
+    background-color: rgb(248, 229, 158);
+}
+
+.done-bg {
+    background-color: rgb(200, 223, 198);
+}
+
+/* Column title */
+.column-title {
+    margin: 30px;
+}
+
+/* Task card */
+.task-card {
+    background-color: white;
+    margin: 10px;
+    height: 80px;
+    width: 90%;
+}
+
+.task-title {
+    padding: 10px 0 0 10px;
+}
+
+.task-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.task-desc {
+    padding: 10px;
+}
+
+.task-desc-left {
+    padding: 10px 0 0 5px;
+}
+
+/* Status pill */
+.status-pill {
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.status-text {
+    padding: 5px 10px;
+}
+
+/* Pending */
+.pending-bg {
+    background-color: rgb(252, 230, 149);
+}
+
+.pending-text {
+    color: rgb(128, 127, 126);
+}
+
+/* In progress */
+.progress-bg-pill {
+    background-color: rgb(246, 121, 49);
+}
+
+.progress-bg-pill-2 {
+    background-color: rgb(239, 117, 56);
+}
+
+.progress-text {
+    color: bisque;
+}
+
+/* Completed */
+.done-bg-pill {
+    background-color: rgb(69, 166, 55);
+}
+
+.done-bg-pill-2 {
+    background-color: rgb(35, 159, 45);
+}
+
+.done-text {
+    color: azure;
+}
+
+
+.card-1,
+.card-2,
+.card-3,
+.card-4 {
+    display: flex;
+    width: 25%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Card colors (already match your project) */
+.card-1 {
+    background-color: rgb(62, 162, 244);
+}
+
+.card-2 {
+    background-color: rgb(244, 208, 62);
+}
+
+.card-3 {
+    background-color: rgb(53, 164, 39);
+}
+
+.card-4 {
+    background-color: rgb(122, 64, 163);
+}
+
+/* Icon wrapper */
+.card-icon {
+    display: flex;
+    justify-content: left;
+    padding: 10px;
+}
+
+.card-img {
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+}
+
+/* Text section */
+.card-text {
+    padding: 10px;
+}
+
+.card-number {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.card-label {
+    font-size: 20px;
+    color: white;
+}
